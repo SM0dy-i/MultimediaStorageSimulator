@@ -1,0 +1,11 @@
+Multimedia Storage Performance Simulator
+Last run: 7d5cd873a8
+RAID: RAID 5
+Files: 6
+Data size: 2.2343 MB
+Elapsed time: 0.815056 seconds
+Throughput: 2.7413 MB/s
+Usable capacity: 400.0000 GB
+Redundancy overhead: 80.0000 GB
+
+Timing is measured for software file operations in this environment; it is not a physical RAID benchmark.

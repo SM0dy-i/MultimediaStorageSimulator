@@ -1,0 +1,69 @@
+{
+  "run_id": "87c44ac942",
+  "raid_level": "RAID 1",
+  "num_disks": 4,
+  "chunk_size_bytes": 1048576,
+  "files": [
+    {
+      "filename": "\u76849.gif",
+      "size_bytes": 1147312,
+      "sha256": "8c5a024584345719e8fe56ab34d7522c5a017637a9d585c7410f8a29d78d0be8",
+      "mirror_disks": [
+        0,
+        1
+      ],
+      "relative_path": "file_00000_\u76849.gif"
+    },
+    {
+      "filename": "e9d451c887aa8e6ea5be434e13ded954.jpg",
+      "size_bytes": 44418,
+      "sha256": "0f99cc65b7e7eb719d00e7a3206a8c805ee62c99c2188973c80facae175089a7",
+      "mirror_disks": [
+        2,
+        3
+      ],
+      "relative_path": "file_00001_e9d451c887aa8e6ea5be434e13ded954.jpg"
+    },
+    {
+      "filename": "gatito navidad.jpg",
+      "size_bytes": 5492,
+      "sha256": "823bd95721b0df59d958e07640f2e6ac68361e20e55f7b0de6f1a0aa522195a9",
+      "mirror_disks": [
+        0,
+        1
+      ],
+      "relative_path": "file_00002_gatito navidad.jpg"
+    },
+    {
+      "filename": "Green Screen Happy Happy Happy Cat Meme.mp4",
+      "size_bytes": 901952,
+      "sha256": "4c8fc9434fbc40556113e5b2f42fc4ba3e51872427019e7390e2f18150546890",
+      "mirror_disks": [
+        2,
+        3
+      ],
+      "relative_path": "file_00003_Green Screen Happy Happy Happy Cat Meme.mp4"
+    },
+    {
+      "filename": "togif-1.gif",
+      "size_bytes": 203456,
+      "sha256": "82c82d467d0a5e987e431f79f6d5e76c626a2d31ab0a01dc3254d3ea1a6c18e9",
+      "mirror_disks": [
+        0,
+        1
+      ],
+      "relative_path": "file_00004_togif-1.gif"
+    },
+    {
+      "filename": "Zoro _3.jpg",
+      "size_bytes": 40231,
+      "sha256": "ba9d29f2d55326906a7af8f4be8f3c7d4889b2947e3ffd772c2b335e3722b4a4",
+      "mirror_disks": [
+        2,
+        3
+      ],
+      "relative_path": "file_00005_Zoro _3.jpg"
+    }
+  ],
+  "raid5_stripes": []
+}

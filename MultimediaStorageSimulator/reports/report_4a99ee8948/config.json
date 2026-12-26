@@ -1,0 +1,6 @@
+{
+  "raid_level": "RAID 5",
+  "num_disks": 3,
+  "disk_size_gb": 80.0,
+  "chunk_size_kb": 1024
+}

@@ -1,0 +1,141 @@
+{
+  "run_id": "7d5cd873a8",
+  "raid_level": "RAID 5",
+  "num_disks": 6,
+  "chunk_size_bytes": 1048576,
+  "files": [
+    {
+      "filename": "Green Screen Happy Happy Happy Cat Meme.mp4",
+      "size_bytes": 901952,
+      "sha256": "4c8fc9434fbc40556113e5b2f42fc4ba3e51872427019e7390e2f18150546890",
+      "chunks": [
+        {
+          "stripe": 0,
+          "disk": 1,
+          "path": "stripe_00000000.bin",
+          "size": 901952,
+          "chunk_index": 0
+        }
+      ]
+    },
+    {
+      "filename": "e9d451c887aa8e6ea5be434e13ded954.jpg",
+      "size_bytes": 44418,
+      "sha256": "0f99cc65b7e7eb719d00e7a3206a8c805ee62c99c2188973c80facae175089a7",
+      "chunks": [
+        {
+          "stripe": 0,
+          "disk": 2,
+          "path": "stripe_00000000.bin",
+          "size": 44418,
+          "chunk_index": 0
+        }
+      ]
+    },
+    {
+      "filename": "gatito navidad.jpg",
+      "size_bytes": 5492,
+      "sha256": "823bd95721b0df59d958e07640f2e6ac68361e20e55f7b0de6f1a0aa522195a9",
+      "chunks": [
+        {
+          "stripe": 0,
+          "disk": 3,
+          "path": "stripe_00000000.bin",
+          "size": 5492,
+          "chunk_index": 0
+        }
+      ]
+    },
+    {
+      "filename": "togif-1.gif",
+      "size_bytes": 203456,
+      "sha256": "82c82d467d0a5e987e431f79f6d5e76c626a2d31ab0a01dc3254d3ea1a6c18e9",
+      "chunks": [
+        {
+          "stripe": 0,
+          "disk": 4,
+          "path": "stripe_00000000.bin",
+          "size": 203456,
+          "chunk_index": 0
+        }
+      ]
+    },
+    {
+      "filename": "Zoro _3.jpg",
+      "size_bytes": 40231,
+      "sha256": "ba9d29f2d55326906a7af8f4be8f3c7d4889b2947e3ffd772c2b335e3722b4a4",
+      "chunks": [
+        {
+          "stripe": 0,
+          "disk": 5,
+          "path": "stripe_00000000.bin",
+          "size": 40231,
+          "chunk_index": 0
+        }
+      ]
+    },
+    {
+      "filename": "\u76849.gif",
+      "size_bytes": 1147312,
+      "sha256": "8c5a024584345719e8fe56ab34d7522c5a017637a9d585c7410f8a29d78d0be8",
+      "chunks": [
+        {
+          "stripe": 1,
+          "disk": 0,
+          "path": "stripe_00000001.bin",
+          "size": 1048576,
+          "chunk_index": 0
+        },
+        {
+          "stripe": 1,
+          "disk": 2,
+          "path": "stripe_00000001.bin",
+          "size": 98736,
+          "chunk_index": 1
+        }
+      ]
+    }
+  ],
+  "raid5_stripes": [
+    {
+      "stripe": 0,
+      "parity_disk": 0,
+      "disk_paths": {
+        "0": "stripe_00000000.bin",
+        "1": "stripe_00000000.bin",
+        "2": "stripe_00000000.bin",
+        "3": "stripe_00000000.bin",
+        "4": "stripe_00000000.bin",
+        "5": "stripe_00000000.bin"
+      },
+      "sha256_by_disk": {
+        "1": "a3d45f65b3864bccac531073d92ab366510df1e79b0a30a339abb757c7390e5e",
+        "2": "6130f29f4a17925177ad70580f5fd8162be66a79c90b65f82a2659dffa2ed1d9",
+        "3": "fd4934f3a1c87f736e739ebfdd468542251e2996d57bf8728ed5663f42ecf2b0",
+        "4": "65e5cc218993281a34971fdc57974fdbd4114ecaa616d8869296924b16df9800",
+        "5": "bdbb839d7b3d5cc8c1c17ab90949a38bcb16091ee7c10e9333a89e62d2c643ad",
+        "0": "79c4726174e98bb7558bdda37fc87f963697a878c4ed4037b3e82822d04453d1"
+      }
+    },
+    {
+      "stripe": 1,
+      "parity_disk": 1,
+      "disk_paths": {
+        "0": "stripe_00000001.bin",
+        "1": "stripe_00000001.bin",
+        "2": "stripe_00000001.bin",
+        "3": "stripe_00000001.bin",
+        "4": "stripe_00000001.bin",
+        "5": "stripe_00000001.bin"
+      },
+      "sha256_by_disk": {
+        "0": "7973ea22df65733e366c7ae74bc485893eb791fb76fd3a835aa17f493fded387",
+        "2": "f15a9dd3332305db73a79f88ba4fd209e5581ca1c824ccf215fefe55f2beb982",
+        "3": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+        "4": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+        "5": "30e14955ebf1352266dc2ff8067e68104607e750abb9d3b36582b8af909fcb58",
+        "1": "3c9f45da0acc9024e255f0af3330ea3d18e049a8c85d3c458e35fec2a75c9bab"
+      }
+    }
+  ]
+}
